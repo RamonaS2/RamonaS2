@@ -1,24 +1,69 @@
-# 💫 About Me:
-👩‍Olá, sou a Ramona<br>⏳ Tenho 22 anos<br>👩‍🎓Sou estudante de Física bacharelado com foco em física computacional na Universidade Federal do Piauí<br>🚀Sou desenvolvedora Full Stack<br>💚Formada em desenvolvimeto web na @beTrybe<br>📖Um detalhe aleatório sobre mim é que amo ler e meu humor varia de acordo com o livro que estou lendo.
+# Ramona Bandeira
 
+**Desenvolvedora Fullstack | Graduanda em Física e Análise e Desenvolvimento de Sistemas**
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/93KkJ8eF) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/ramonabandeira/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramona-bandeira/) 
+Sou desenvolvedora Fullstack com formação em Desenvolvimento Web pela Trybe, formação complementar em Java e experiência profissional freelancer.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=plastic&logo=heroku&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=plastic&logo=Trello&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=plastic&logo=eslint&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=RamonaS2&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=RamonaS2&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RamonaS2&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Atualmente, curso Física na Universidade Federal do Piauí (UFPI) e Análise e Desenvolvimento de Sistemas na Estácio.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RamonaS2&theme=dracula&no-frame=true&no-bg=false&margin-w=4)
+Minha trajetória combina desenvolvimento de software, raciocínio analítico e resolução de problemas. Tenho interesse na construção de aplicações web, desenvolvimento de APIs, arquitetura de software e qualidade de código.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+## Tecnologias
 
----
-[![](https://visitcount.itsvg.in/api?id=RamonaS2&icon=2&color=0)](https://visitcount.itsvg.in)
+**Frontend**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+React · TypeScript · JavaScript · HTML5 · CSS3 · Redux
+
+**Backend**
+
+Node.js · Express · Java · REST APIs
+
+**Banco de dados**
+
+MySQL · MongoDB · Prisma · Sequelize
+
+**Testes e ferramentas**
+
+Git · GitHub · Docker · Vitest · Supertest · React Testing Library · GitHub Actions · Linux
+
+## Projetos em destaque
+
+### Be Project
+
+Diretório responsivo de funcionários desenvolvido em React e TypeScript, com pesquisa por nome, cargo e telefone, navegação por teclado e tratamento de estados da interface.
+
+Evolução independente de um desafio técnico da Bemobile, com 12 testes automatizados, integração contínua e publicação na Vercel.
+
+**Tecnologias:** React, TypeScript, Vite, CSS Modules e Vitest.
+
+- [Código-fonte](https://github.com/RamonaS2/be-project)
+- [Demonstração online](https://be-project-main.vercel.app/)
+
+### DevBlog API
+
+API REST para publicação de artigos e gerenciamento de rascunhos, com autenticação JWT, autorização por autoria, validação de dados e persistência relacional.
+
+O projeto conta com 42 testes automatizados, documentação OpenAPI, integração contínua e publicação no Render.
+
+**Tecnologias:** Node.js, Express, TypeScript, Prisma, MySQL, Zod, Vitest e Supertest.
+
+- [Código-fonte](https://github.com/RamonaS2/devblog-api)
+- [Documentação OpenAPI](https://github.com/RamonaS2/devblog-api/blob/master/openapi.json)
+- [Status da API](https://devblog-api-l6yd.onrender.com/health)
+
+A evolução recente desses projetos inclui desenvolvimento assistido por inteligência artificial, revisão técnica, testes e publicação supervisionada.
+
+## Formação
+
+- Física — Universidade Federal do Piauí (2022 – atual)
+- Análise e Desenvolvimento de Sistemas — Estácio (2025 – atual)
+- Desenvolvimento Web Fullstack — Trybe
+- Formação complementar em Java — Trybe / Hub Floripa
+
+## Objetivo profissional
+
+Busco oportunidades de estágio em desenvolvimento de software, com interesse em desenvolvimento Fullstack, Frontend e Backend.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/ramona-bandeira/)
